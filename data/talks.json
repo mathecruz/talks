@@ -1,5 +1,12 @@
 [
 	{
+		"title": "Quarkus Flow: a espinha dorsal para orquestração de agentes modernos",
+		"date": "2026-12-05",
+		"location": "DevFest SJC 2026, São José dos Campos — GDG São José dos Campos",
+		"slides": "https://docs.google.com/presentation/d/1AADj6I_86HswzzCejaigUr1Mett0sHwcyMVY4nOQYak/edit?usp=sharing",
+		"demo": "https://github.com/mathecruz/expenses-flow"
+	},
+	{
 		"title": "Domine a orquestração de agentes em Java com Quarkus Flow",
 		"date": "2026-10-06",
 		"location": "Adyen, São José dos Campos - JUG Vale",
